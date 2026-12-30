@@ -15,11 +15,10 @@ Every ABW sensor plugs straight into a SPIKE Prime hub port and shows up as a co
 
 - 🛒 **Shop:** [advancedbotworks.com](https://advancedbotworks.com)
 - 📖 **Documentation:** [docs.advancedbotworks.com](https://docs.advancedbotworks.com): getting started, channel tables, example code, firmware updates
-- 💾 **Firmware:** [abw-sensors](https://github.com/advancedbotworks/abw-sensors): the open-source (GPL-3.0) code that runs on every sensor
+- 💾 **v1 sensor firmware:** [abw-sensors](https://github.com/advancedbotworks/abw-sensors): source code of firmware v2.0.0 for the v1 sensors (GPL-3.0)
 
 ### Help
 
-- **Bugs or ideas?** [Open an issue](https://github.com/advancedbotworks/abw-sensors/issues/new/choose) on the firmware repo.
-- **Orders, shipping or warranty?** Email **support@advancedbotworks.com** (please don't post order details on GitHub).
+- **Questions, bugs, orders or warranty?** Email **support@advancedbotworks.com**.
 
 <sub>LEGO® and SPIKE™ are trademarks of the LEGO Group, which does not sponsor or endorse Advanced Bot Works.</sub>
